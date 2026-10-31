@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "HH Автопилот — автоотклики на hh.ru",
+  "version": "1.3.0",
+  "description": "Автоотклики на hh.ru: фильтры (сниппет и полный текст), скоринг совпадения, статусы откликов с бейджами, расписание, лимиты.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://hh.ru/*",
+        "https://*.hh.ru/*"
+      ],
+      "js": [
+        "hh-autopilot.user.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
